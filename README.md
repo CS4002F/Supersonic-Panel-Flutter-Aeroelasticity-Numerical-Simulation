@@ -1,4 +1,5 @@
 Supersonic Panel Flutter
+
 Master's in Aerodynamics · Sorbonne Université · December 2026
 
 [Project report (PDF)](./Supersonic_Panel_Flutter.pdf) · [MATLAB code](./superpaf_fem.m)
