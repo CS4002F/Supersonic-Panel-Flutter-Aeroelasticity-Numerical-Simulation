@@ -3,7 +3,9 @@ Supersonic Panel Flutter
 Master's in Aerodynamics · Sorbonne Université · December 2026
 
 [Project report (PDF)](./Supersonic_Panel_Flutter.pdf) · [MATLAB code](./superpaf_fem.m)
+
 Project overview
+
 When a thin panel vibrates in supersonic airflow, the motion of the panel changes the pressure acting on it. If the flow supplies more energy than the panel loses over each cycle, the oscillations grow and can damage the structure. This interaction between aerodynamic, elastic and inertial forces gives rise to flutter.
 
 We set out to predict when flutter begins and how the end supports affect the stability of the panel. We modelled the panel in MATLAB using finite elements and linear piston theory. We then compared two ways of finding the flutter threshold. Modal analysis tracks the growth rates of the vibration modes, while Newmark time integration shows how the panel responds to a small initial displacement.
